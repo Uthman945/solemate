@@ -1,0 +1,7 @@
+<svg width="800" height="800" viewBox="0 0 800 800" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="City Glide">
+  <rect width="800" height="800" fill="#e5e7eb"/>
+  <g transform="translate(80,420)" fill="none" stroke="#1f2937" stroke-width="12">
+    <path d="M0,0 C100,-100 300,-120 520,0 C620,60 620,140 520,140 L80,140 C20,140 -20,60 0,0 Z" fill="#fff"/>
+    <rect x="120" y="120" width="300" height="8" fill="#1f2937" stroke="none"/>
+  </g>
+</svg>

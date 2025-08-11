@@ -1,0 +1,7 @@
+<svg width="800" height="800" viewBox="0 0 800 800" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Studio Flex alt">
+  <rect width="800" height="800" fill="#fecaca"/>
+  <g transform="translate(60,380)" fill="none" stroke="#7f1d1d" stroke-width="12">
+    <path d="M0,0 C120,-120 320,-120 540,0 C660,60 640,160 520,160 L80,160 C20,160 -20,80 0,0 Z" fill="#fff"/>
+    <circle cx="520" cy="160" r="10" fill="#fbbf24" stroke="none"/>
+  </g>
+</svg>
