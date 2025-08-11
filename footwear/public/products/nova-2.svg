@@ -1,0 +1,7 @@
+<svg width="800" height="800" viewBox="0 0 800 800" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Nova Trail alt">
+  <rect width="800" height="800" fill="#d9f99d"/>
+  <g transform="translate(100,360)" fill="none" stroke="#14532d" stroke-width="12">
+    <path d="M0,60 C120,-60 300,-100 520,0 C640,60 640,180 520,180 L60,180 C0,180 -20,120 0,60 Z" fill="#fff"/>
+    <circle cx="520" cy="180" r="12" fill="#65a30d" stroke="none"/>
+  </g>
+</svg>
